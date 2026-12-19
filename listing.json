@@ -1,0 +1,19 @@
+{
+  "name": "dsh-docs-live",
+  "displayName": { "en": "Docs Live", "zh": "实时文档" },
+  "tagline": {
+    "en": "Search live library docs from allowlisted hosts — cached, capped and safe.",
+    "zh": "只从白名单域名检索最新库文档，有缓存、有上限、安全可控"
+  },
+  "description": {
+    "en": "docs_search / docs_get / docs_version: look up library documentation from an allowlist (registry.npmjs.org, pypi.org, crates.io, raw.githubusercontent.com, developer.mozilla.org, react.dev, nodejs.org, docs.python.org, go.dev, doc.rust-lang.org, pkg.go.dev, api.github.com). BM25 keyword ranking returns top 3 sections; 24h cache in .dsh/docs-live-cache/; 5s timeout; 2MB response cap; invalid library names like evil.com/../../etc/passwd are rejected; offline returns a clear error. The only plugin allowed to call fetch().",
+    "zh": "docs_search / docs_get / docs_version：只从白名单域名（registry.npmjs.org、pypi.org、crates.io、raw.githubusercontent.com、developer.mozilla.org、react.dev、nodejs.org、docs.python.org、go.dev、doc.rust-lang.org、pkg.go.dev、api.github.com）取文档；关键词/BM25 打分取前 3 段；缓存到 .dsh/docs-live-cache/ 24 小时；5 秒超时、响应上限 2MB；evil.com/../../etc/passwd 这类库名直接拒绝；离线明确报错不崩。唯一允许 fetch 的插件。"
+  },
+  "tags": ["dsh", "docs", "documentation", "search", "npm", "pypi", "reference"],
+  "tools": ["docs_search", "docs_get", "docs_version"],
+  "commands": ["docs"],
+  "install": "dsh plugin --profile web add dsh-docs-live",
+  "compat": { "dsh": ">=0.2.2-rc.5 <0.3.0", "node": ">=20", "l5": true },
+  "license": "MIT",
+  "price": 0
+}

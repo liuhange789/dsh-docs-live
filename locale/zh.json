@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "实时文档",
+    "description": "只从白名单域名（npm、PyPI、crates.io、nodejs.org、react.dev、MDN 等）检索最新库文档，关键词/BM25 打分取前 3 段；本地缓存 24 小时，5 秒超时、单响应 2MB 上限；离线给明确报错不崩。零配置、零密钥。"
+  }
+}

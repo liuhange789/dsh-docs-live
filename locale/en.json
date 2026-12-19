@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Docs Live",
+    "description": "Search live library documentation from allowlisted hosts (npm, PyPI, crates.io, nodejs.org, react.dev, MDN…) with BM25 ranking, a 24h local cache, 5s timeout and 2MB response cap. No config, no API key."
+  }
+}

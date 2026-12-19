@@ -1,0 +1,24 @@
+{
+  "name": "dsh-docs-live",
+  "version": "0.1.0",
+  "description": "Search live library documentation from allowlisted hosts (npm, PyPI, crates.io, nodejs.org, react.dev, MDN…) with BM25 ranking, a 24h local cache, 5s timeout and 2MB response cap. No config, no API key.",
+  "keywords": ["dsh", "dsh-plugin", "docs", "documentation", "search", "npm", "pypi", "reference"],
+  "author": "liuhange",
+  "license": "MIT",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": { ".": "./lib/index.js", "./package.json": "./package.json" },
+  "files": ["lib", "cordis.patch.yml", "locale", "README.md", "README.zh.md", "LICENSE", "listing.json"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "prepack": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "test": "node scripts/build.mjs && node --test test/*.test.js"
+  },
+  "engines": { "dsh": ">=0.2.2-rc.5 <0.3.0", "node": ">=20" },
+  "repository": { "type": "git", "url": "git+https://github.com/liuhange789/dsh-docs-live.git" },
+  "homepage": "https://github.com/liuhange789/dsh-docs-live#readme",
+  "bugs": { "url": "https://github.com/liuhange789/dsh-docs-live/issues" },
+  "publishConfig": { "access": "public", "provenance": true }
+}
