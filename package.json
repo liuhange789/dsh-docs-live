@@ -1,8 +1,8 @@
 {
   "name": "dsh-docs-live",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Search live library documentation from allowlisted hosts (npm, PyPI, crates.io, nodejs.org, react.dev, MDN…) with BM25 ranking, a 24h local cache, 5s timeout and 2MB response cap. No config, no API key.",
-  "keywords": ["dsh", "dsh-plugin", "docs", "documentation", "search", "npm", "pypi", "reference"],
+  "keywords": ["dsh", "dsh-plugin", "docs", "documentation", "search", "npm", "pypi", "reference","文档搜索","官方文档","接口文档"],
   "author": "liuhange",
   "license": "MIT",
   "type": "module",
